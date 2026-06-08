@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "MVY9BqAvzWx1jQC4qQ9nhaF1H3bkdaIPAvRNvayrk4I=",
+  "Source": "FindMyThing.Api",
+  "BasePath": "_content/FindMyThing.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

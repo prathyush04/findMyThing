@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\FindMyThing.Api.props" />
+</Project>
